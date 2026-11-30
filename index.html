@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Memory Scrapbook - Untukmu, yang Selalu Jadi Rumah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="locked">
+
+    <canvas id="bg"></canvas>
+    <canvas id="fx"></canvas>
+    <div class="aurora"></div>
+
+    <!-- ============ OPENING ============ -->
+    <div id="opening">
+        <div class="op-ring"></div>
+        <div class="op-ring r2"></div>
+        <div class="op-inner">
+            <div class="op-orn"><span>✦</span> &nbsp;Digital Memory Scrapbook&nbsp; <span
+                    style="animation-delay:1.2s">✦</span></div>
+            <h1>Untukmu, yang Selalu Jadi Rumah</h1>
+            <p>Kumpulan jejak kecil dari langkah yang kita ambil bersama. Nyalakan suaranya, lalu gulir perlahan.</p>
+            <button class="btn-magic" id="openBtn">✧ Buka Kenangan ✧</button>
+            <div class="op-hint">🎧 &nbsp;pakai earphone biar lebih terasa</div>
+        </div>
+    </div>
+
+    <!-- ============ MAIN ============ -->
+    <main id="main">
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-stage">
+                <div class="layer moon" data-depth="12"></div>
+                <div class="layer planet p2" data-depth="28"></div>
+                <div class="layer planet p1" data-depth="18"></div>
+                <div class="layer planet p3" data-depth="40"></div>
+                <div class="castle layer" data-depth="6" style="left:50%">
+                    <svg viewBox="0 0 800 330" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#6b4aa8" />
+                                <stop offset=".5" stop-color="#3a2373" />
+                                <stop offset="1" stop-color="#180c3c" />
+                            </linearGradient>
+                            <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#ffd1e3" />
+                                <stop offset="1" stop-color="#8d5bc7" />
+                            </linearGradient>
+                            <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#2a1660" />
+                                <stop offset="1" stop-color="#0d0628" />
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="2.5" result="b" />
+                                <feMerge>
+                                    <feMergeNode in="b" />
+                                    <feMergeNode in="SourceGraphic" />
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- outer towers -->
+                        <rect x="196" y="190" width="40" height="140" fill="url(#cg)" />
+                        <polygon points="188,192 216,124 244,192" fill="url(#sg)" />
+                        <rect x="564" y="190" width="40" height="140" fill="url(#cg)" />
+                        <polygon points="556,192 584,124 612,192" fill="url(#sg)" />
+                        <!-- wall -->
+                        <rect x="210" y="235" width="380" height="95" fill="url(#cg)" />
+                        <g fill="url(#cg)">
+                            <rect x="236" y="225" width="14" height="12" />
+                            <rect x="262" y="225" width="14" height="12" />
+                            <rect x="288" y="225" width="14" height="12" />
+                            <rect x="498" y="225" width="14" height="12" />
+                            <rect x="524" y="225" width="14" height="12" />
+                            <rect x="550" y="225" width="14" height="12" />
+                        </g>
+                        <!-- mid towers -->
+                        <rect x="280" y="150" width="48" height="180" fill="url(#cg)" />
+                        <polygon points="272,152 304,62 336,152" fill="url(#sg)" />
+                        <rect x="472" y="150" width="48" height="180" fill="url(#cg)" />
+                        <polygon points="464,152 496,62 528,152" fill="url(#sg)" />
+                        <!-- keep -->
+                        <rect x="330" y="170" width="140" height="160" fill="url(#cg)" />
+                        <rect x="365" y="100" width="70" height="230" fill="url(#cg)" />
+                        <polygon points="356,102 400,0 444,102" fill="url(#sg)" />
+                        <rect x="336" y="140" width="26" height="40" fill="url(#cg)" />
+                        <polygon points="332,142 349,96 366,142" fill="url(#sg)" />
+                        <rect x="438" y="140" width="26" height="40" fill="url(#cg)" />
+                        <polygon points="434,142 451,96 468,142" fill="url(#sg)" />
+                        <!-- flag -->
+                        <line x1="400" y1="0" x2="400" y2="-2" stroke="#ffd98a" />
+                        <circle cx="400" cy="2" r="3" fill="#ffd98a" filter="url(#glow)" />
+                        <!-- gate -->
+                        <path d="M378 330 V285 a22 22 0 0 1 44 0 V330 Z" fill="#12082e" />
+                        <path d="M378 330 V285 a22 22 0 0 1 44 0 V330" fill="none" stroke="#ffd98a"
+                            stroke-opacity=".5" />
+                        <!-- windows -->
+                        <g fill="#ffd98a" filter="url(#glow)">
+                            <path class="win" d="M393 130 h14 v20 h-14z M393 130 a7 7 0 0 1 14 0" />
+                            <path class="win" d="M393 180 h14 v22 h-14z" />
+                            <rect class="win" x="298" y="185" width="10" height="16" rx="5" />
+                            <rect class="win" x="490" y="185" width="10" height="16" rx="5" />
+                            <rect class="win" x="298" y="225" width="10" height="16" rx="5" />
+                            <rect class="win" x="490" y="225" width="10" height="16" rx="5" />
+                            <rect class="win" x="211" y="215" width="9" height="14" rx="4" />
+                            <rect class="win" x="580" y="215" width="9" height="14" rx="4" />
+                            <rect class="win" x="345" y="215" width="10" height="16" rx="5" />
+                            <rect class="win" x="445" y="215" width="10" height="16" rx="5" />
+                            <rect class="win" x="250" y="265" width="9" height="14" rx="4" />
+                            <rect class="win" x="540" y="265" width="9" height="14" rx="4" />
+                        </g>
+                        <!-- hills -->
+                        <path
+                            d="M0 330 C120 270 220 300 300 312 C380 322 420 322 500 312 C590 300 690 268 800 300 V330 Z"
+                            fill="url(#hill)" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <div class="kicker">✦ Once upon a time, there was us ✦</div>
+                <h2 class="hero-title">Digital Memory<em>Scrapbook</em></h2>
+                <p class="hero-sub">Di antara bintang, planet, dan istana kecil di ujung langit — aku simpan semua jejak
+                    kecil kita di sini, supaya nggak ada satu pun yang hilang.</p>
+                <a href="#scrapbook" class="scroll-hint"><i></i>gulir perlahan</a>
+            </div>
+            <div class="hero-spacer"></div>
+        </section>
+
+        <!-- SCRAPBOOK -->
+        <section id="scrapbook">
+            <span class="eyebrow reveal">Chapter I</span>
+            <h2 class="sec-title reveal">Halaman-Halaman Kita</h2>
+            <div class="divider reveal">✦</div>
+            <p class="sec-sub reveal">Setiap lembar di sini adalah potongan kecil dari hari-hari yang pernah kita lewati
+                bareng. Sederhana, tapi selalu aku simpan baik-baik.</p>
+
+            <div class="book" id="book"></div>
+            <p class="edit-note reveal">✎ Klik foto kita untuk mengganti foto baru yaa.</p>
+        </section>
+
+        <!-- FLIP CARDS -->
+        <section id="reasons">
+            <span class="eyebrow reveal">Chapter II</span>
+            <h2 class="sec-title reveal">Hal kecil yang aku suka dari kamu</h2>
+            <div class="divider reveal">✦</div>
+            <p class="sec-sub reveal">Balik setiap kartunya ada sedikit rahasia di baliknya lohhh.</p>
+            <div class="cards" id="cards"></div>
+        </section>
+
+        <!-- WISHES -->
+        <section id="wishes">
+            <span class="eyebrow reveal">Chapter III</span>
+            <h2 class="sec-title reveal">Bintang-Bintang Harapan</h2>
+            <div class="divider reveal">✦</div>
+            <p class="sec-sub reveal">Ketuk setiap bola kaca untuk menyalakan harapannya.</p>
+            <div class="wishes">
+                <div class="orb reveal" data-wish="Suatu hari nanti, kita datangi satu per satu — berdua.">
+                    <div class="ball"><b>🗺️</b></div>
+                    <h4>Tempat yang belum kita datangi</h4>
+                    <p>✧ ketuk untuk menyalakan ✧</p>
+                </div>
+                <div class="orb reveal" data-wish="Daftar kulinernya panjang, dan aku mau nyobain semuanya sama kamu.">
+                    <div class="ball"><b>🍜</b></div>
+                    <h4>Makanan yang belum kita coba</h4>
+                    <p>✧ ketuk untuk menyalakan ✧</p>
+                </div>
+                <div class="orb reveal" data-wish="Pelan-pelan, satu langkah setiap hari, kita wujudkan bareng-bareng.">
+                    <div class="ball"><b>🌠</b></div>
+                    <h4>Mimpi yang harus kita wujudkan</h4>
+                    <p>✧ ketuk untuk menyalakan ✧</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENVELOPE -->
+        <section id="letter-sec">
+            <span class="eyebrow reveal">The Last Page</span>
+            <h2 class="sec-title reveal">Ada Sesuatu Untukmu</h2>
+            <div class="divider reveal">✦</div>
+            <p class="sec-sub reveal">Sebuah surat kecil yang sudah lama ingin aku sampaikan.</p>
+            <div class="env-stage reveal">
+                <div class="env-float">
+                    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat">
+                        <div class="env-back"></div>
+                        <div class="env-letter">
+                            <div class="l1">Untukmu ♡</div>
+                            <div class="lines"><i></i><i></i><i></i></div>
+                        </div>
+                        <div class="env-front">
+                            <div class="glit"></div>
+                        </div>
+                        <div class="env-flap">
+                            <div class="ff"></div>
+                            <div class="fb"></div>
+                        </div>
+                        <div class="seal">♥</div>
+                    </div>
+                </div>
+                <div class="env-hint" id="envHint">✦ ketuk amplopnya ✦</div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="big">“Always rooting for you.”</div>
+            Dibuat dengan sepenuh hati, untuk seseorang yang spesial ♡
+        </footer>
+    </main>
+
+    <!-- ============ LETTER MODAL ============ -->
+    <div id="letterModal" aria-hidden="true">
+        <div class="paper">
+            <div class="paper-head">
+                <div class="stamp">✉ sepucuk surat, untukmu</div>
+                <div class="paper-actions">
+                    <button class="chip" id="skipBtn">Tampilkan semua</button>
+                    <button class="chip" id="closeBtn">Tutup ✕</button>
+                </div>
+            </div>
+            <div class="paper-body" id="paperBody">
+                <div id="typed"></div>
+                <div class="finale" id="finale">
+                    <div class="quote">"In a world full of temporary things, I want to be your constant."</div>
+                    <div class="love">"I LOVE U MORE MY WORLD"</div>
+                    <div class="hearts"><span>💗</span><span>💖</span><span>💗</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ MUSIC PLAYER ============ -->
+    <div class="player" id="player">
+        <div class="disc"></div>
+        <div class="trk">
+            <small>Track 1</small>
+            <b>Hai Rumahku</b>
+            <span id="trkStatus">siap diputar</span>
+        </div>
+        <div class="eq"><i></i><i></i><i></i><i></i></div>
+        <button class="pbtn" id="playBtn" aria-label="Putar / Jeda">
+            <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M7 4v16l13-8z" />
+            </svg>
+            <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" style="display:none">
+                <path d="M6 4h4v16H6zM14 4h4v16h-4z" />
+            </svg>
+        </button>
+        <button class="pick" id="pickBtn" title="Pilih file lagu dari perangkat">♪ pilih lagu</button>
+        <input type="file" id="songFile" accept="audio/*" hidden>
+    </div>
+
+    <audio id="bgm" src="hijau.mp3" loop preload="auto"></audio>
+
+    <!-- Jika berada di dalam folder 'music' -->
+    <audio id="bgm" src="music/hijau.mp3" loop preload="auto"></audio>
+    <input type="file" id="photoFile" accept="image/*" hidden>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
